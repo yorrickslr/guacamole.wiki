@@ -1,8 +1,8 @@
 ![Guacamole](https://github.com/yorrickslr/guacamole/wiki/logo.png)
 
-[Home](https://github.com/yorrickslr/guacamole/wiki/Home)
+### [Home](https://github.com/yorrickslr/guacamole/wiki/Home)
 
-**Tutorial**
+### Tutorial
   * [Beginner](https://github.com/yorrickslr/guacamole/wiki/Tutorial-for-Beginners)
     * [Window](https://github.com/yorrickslr/guacamole/wiki/Tutorial-for-Beginners-[Window])
     * [Load Object](https://github.com/yorrickslr/guacamole/wiki/Tutorial-for-Beginners-[Load-Object])
