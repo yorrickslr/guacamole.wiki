@@ -1,5 +1,7 @@
 Build your first Guacamole apps and understand the basics!
 
+You will find the according code under `tutorial/beginner`
+
 ### Overview
 
   0. **[Window](https://github.com/yorrickslr/guacamole/tutorial/beginner/Tutorial-for-Beginners-[window])**<br>
